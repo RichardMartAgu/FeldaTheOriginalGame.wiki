@@ -13,7 +13,7 @@ Welcome to the FeldaTheOriginalGame wiki!
 
 * ### Para moverse utilizaremos las flechas de dirección.
 
-* ### También podremos pausar el juego con la tecla "ESC" y poder quitar la música de fondo o incluso ir al menú principal para ajustar la dificultad o empezar una partida nueva.
+* ### También podremos pausar el juego con la tecla "ESC" y poder quitar la música de fondo o incluso ir al menú principal para ajustar la [dificultad](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/dificultad) o empezar una partida nueva.
 
 * ### Hay tres tipos de [dificultad](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/dificultad).
 
