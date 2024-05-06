@@ -5,7 +5,7 @@ Welcome to the FeldaTheOriginalGame wiki!
 
 * ### El juego esta creado en "LibGDX" con físicas "Box2d". 
 
-* ### En el llevas un personaje el cual puede atacar para eliminar [enemigos](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/enemigos)que dejarán caer [Item](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/Items) aleatoriamente.
+* ### En el llevas un personaje el cual puede atacar para eliminar [enemigos](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/enemigos) que dejarán caer [Item](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/Items) aleatoriamente.
 
 * ### También, repartidos por los mapas tendremos diferentes [enemigos](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/enemigos)que nos complicarán el camino.
 
