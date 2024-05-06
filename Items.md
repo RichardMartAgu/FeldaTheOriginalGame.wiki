@@ -1,4 +1,4 @@
-### En esos ítems tenemos:
+### Tenemos diferentes ítems en el juego:
 1. El cerrazón: restablece un corazón de vida.
 ![heart](https://github.com/RichardMartAgu/FeldaTheOriginalGame/assets/125735052/60df1b23-f28c-4053-aca9-958acded3c43)
 
