@@ -7,13 +7,6 @@ Welcome to the FeldaTheOriginalGame wiki!
 
 ### En el llevas un personaje el cual puede atacar para eliminar enemigos que dejarán caer [Item](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/Items) aleatoriamente.
 
-### En esos ítems tenemos:
-1. El cerrazón: restablece un corazón de vida.
-![heart](https://github.com/RichardMartAgu/FeldaTheOriginalGame/assets/125735052/60df1b23-f28c-4053-aca9-958acded3c43)
-
-2. Rupia: se acumulan para obtener la puntuación, estas últimas, además de soltarlas enemigos caídos, están repartidas por loas mapas.
-![rupia](https://github.com/RichardMartAgu/FeldaTheOriginalGame/assets/125735052/4f57c38b-5f3e-4445-bef7-487f03cb6c84)
-
 ### También, repartidos por los mapas tendremos diferentes enemigos:
 1. Green: Enemigo que persigue al jugador incansablemente.
 ![green_bubble_down_4](https://github.com/RichardMartAgu/FeldaTheOriginalGame/assets/125735052/f4396c27-886b-4c5c-bf3a-70d64570174b)
