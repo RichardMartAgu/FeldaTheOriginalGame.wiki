@@ -5,7 +5,7 @@ Welcome to the FeldaTheOriginalGame wiki!
 
 ### El juego esta creado en "LibGDX" con físicas "Box2d". 
 
-### En el llevas un personaje el cual puede atacar para eliminar enemigos que dejarán caer ítems aleatoriamente.
+### En el llevas un personaje el cual puede atacar para eliminar enemigos que dejarán caer [Item](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/Items) aleatoriamente.
 
 ### En esos ítems tenemos:
 1. El cerrazón: restablece un corazón de vida.
