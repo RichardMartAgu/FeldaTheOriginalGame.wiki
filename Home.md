@@ -15,10 +15,6 @@ Welcome to the FeldaTheOriginalGame wiki!
 
 ### También podremos pausar el juego con la tecla "ESC" y poder quitar la música de fondo o incluso ir al menú principal para ajustar la dificultad o empezar una partida nueva.
 
-### Hay tres tipos de [dificultad](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/dificultad):
-
-1.Fácil: enemigos con menos vida y más lentos.
-2.Media: enemigos con la vida estándar del juego.
-3.Difícil: enemigos con más vida y más veloces. 
+### Hay tres tipos de [dificultad](https://github.com/RichardMartAgu/FeldaTheOriginalGame/wiki/dificultad).
 
 ### El objetivo es pasar a través de los diferentes mapas sin morir utilizando el ingenio o la fuerza en busca de Felda, la cual parece estar en peligro.
